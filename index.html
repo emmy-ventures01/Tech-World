@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>World of Tech</title>
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin:0;
+    background:#f5f5f5; /* soft grey background */
+    color:#000000;
+}
+header {
+    background:#0a1f44; /* dark blue header */
+    color:#ffffff;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+header img {
+    height:50px;
+}
+/* Nav links as white rectangle text */
+nav a {
+    background:#ffffff;
+    color:#0a1f44;
+    margin-left:10px;
+    padding:8px 15px;
+    border-radius:4px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:0.95em;
+    display:inline-block;
+    text-align:center;
+    transition: background 0.2s;
+}
+nav a:hover {
+    background:#e0e0e0; /* subtle grey hover */
+}
+
+main {
+    max-width:1000px;
+    margin:50px auto;
+    text-align:center;
+}
+h1 {
+    font-size:3em;
+    margin-bottom:10px;
+    color:#0a1f44; /* dark blue heading */
+}
+p {
+    font-size:1.2em;
+    margin-bottom:40px;
+    color:#555555; /* grey secondary text */
+}
+
+/* Buttons container */
+.courses {
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:20px;
+    max-width:800px;
+    margin:0 auto;
+}
+
+/* Quiz buttons */
+button.course-btn {
+    padding:20px 10px;
+    font-size:1.1em;
+    border:none;
+    border-radius:8px;
+    background:#ffffff; /* white buttons */
+    color:#0a1f44; /* dark text */
+    cursor:pointer;
+    transition: all 0.3s;
+    box-shadow: 0px 3px 6px rgba(0,0,0,0.1);
+}
+button.course-btn:hover {
+    background:#00bfff; /* blue hover */
+    color:#ffffff;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <img src="https://cdn-icons-png.flaticon.com/512/2910/2910765.png" alt="Tech Logo">
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <h1>Welcome to the World of Tech</h1>
+    <p>Choose a quiz to test your skills and challenge yourself</p>
+
+    <div class="courses">
+        <button class="course-btn" onclick="location.href='computer-programming.html'">Computer Programming Quiz</button>
+        <button class="course-btn" onclick="location.href='web-designing.html'">Web Designing Quiz</button>
+        
+        <button class="course-btn" onclick="location.href='coding.html'">Coding Quiz</button>
+        <button class="course-btn" onclick="location.href='web-development.html'">Web Development Quiz</button>
+        
+        <button class="course-btn" onclick="location.href='data-analysis.html'">Data Analysis Quiz</button>
+        <button class="course-btn" onclick="location.href='ethical-hacking.html'">Ethical Hacking Quiz</button>
+        
+        <button class="course-btn" onclick="location.href='backend-development.html'">Backend Development Quiz</button>
+        <button class="course-btn" onclick="location.href='cloud-computing.html'">Cloud Computing Quiz</button>
+        
+        <button class="course-btn" onclick="location.href='ai-ml.html'">Artificial Intelligence / Machine Learning Quiz</button>
+        <button class="course-btn" onclick="location.href='mobile-app-development.html'">Mobile App Development Quiz</button>
+    </div>
+
+</main>
+
+</body>
+</html>
